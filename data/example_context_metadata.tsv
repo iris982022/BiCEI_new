@@ -1,0 +1,13 @@
+input_id	source	project	sample_type	tissue	tumor_or_disease
+example_gtex_brain_1	GTEx	Brain_Cortex	Normal	Brain	normal
+example_gtex_brain_2	GTEx	Brain_Cortex	Normal	Brain	normal
+example_gtex_brain_3	GTEx	Brain_Cortex	Normal	Brain	normal
+example_gtex_liver_1	GTEx	Liver	Normal	Liver	normal
+example_gtex_liver_2	GTEx	Liver	Normal	Liver	normal
+example_gtex_liver_3	GTEx	Liver	Normal	Liver	normal
+example_tcga_brca_1	TCGA	BRCA	Primary_Tumor	Breast	tumor
+example_tcga_brca_2	TCGA	BRCA	Primary_Tumor	Breast	tumor
+example_tcga_brca_3	TCGA	BRCA	Primary_Tumor	Breast	tumor
+example_tcga_luad_1	TCGA	LUAD	Primary_Tumor	Lung	tumor
+example_tcga_luad_2	TCGA	LUAD	Primary_Tumor	Lung	tumor
+example_tcga_luad_3	TCGA	LUAD	Primary_Tumor	Lung	tumor

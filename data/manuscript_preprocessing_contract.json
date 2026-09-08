@@ -1,0 +1,10 @@
+{
+  "cohort_samples": 19690,
+  "harmonized_expression_genes_before_prevalence_filter": 63856,
+  "expression_prevalence_definition": "expression > 0 in at least 95% of all cohort samples",
+  "expression_minimum_prevalence": 0.95,
+  "expression_candidates_after_prevalence_filter": 30694,
+  "model_expression_features": 12000,
+  "model_expression_selection": "whitelist retention followed by variance ranking computed on training samples only",
+  "upstream_output_and_modeling_input": "data/final_data_index.tsv"
+}
